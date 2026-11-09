@@ -1,0 +1,11 @@
+{
+	"BuildId": "19505902",
+	"Modules": 
+	{
+		"AzureSpatialAnchorsForOpenXR": "UnrealEditor-AzureSpatialAnchorsForOpenXR.dll",
+		"MicrosoftOpenXR": "UnrealEditor-MicrosoftOpenXR.dll",
+		"MicrosoftOpenXREditor": "UnrealEditor-MicrosoftOpenXREditor.dll",
+		"MicrosoftOpenXRRuntimeSettings": "UnrealEditor-MicrosoftOpenXRRuntimeSettings.dll",
+		"NuGetModule": "UnrealEditor-NuGetModule.dll"
+	}
+}
